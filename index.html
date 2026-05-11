@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+    <section class="surprise-cover" id="surpriseCover" aria-label="Surprise cover">
+      <div class="cover-sparkles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="gift-box" aria-hidden="true">
+        <div class="gift-lid"></div>
+        <div class="gift-ribbon-vertical"></div>
+        <div class="gift-ribbon-horizontal"></div>
+      </div>
+      <p class="date-pill">18 May</p>
+      <h1>A Little Surprise</h1>
+      <p class="message">
+        I made something special for your birthday. Open it slowly.
+      </p>
+      <button class="primary-button open-button" id="openSurprise" type="button">
+        Open Surprise
+      </button>
+    </section>
+
+    <main class="page-shell is-hidden" id="birthdayPage">
+      <section class="hero" aria-label="Birthday wish">
+        <div class="floating-layer" aria-hidden="true">
+          <span class="balloon balloon-one"></span>
+          <span class="balloon balloon-two"></span>
+          <span class="balloon balloon-three"></span>
+          <span class="star star-one"></span>
+          <span class="star star-two"></span>
+          <span class="star star-three"></span>
+        </div>
+
+        <div class="hero-copy">
+          <p class="date-pill">18 May</p>
+          <h1>💖 Happy Birthday, My Love Nikath Anjum 💖</h1>
+          <p class="message">
+            Today is for your smile, your dreams, and every beautiful memory we
+            are still going to make together.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button" id="celebrateButton" type="button">
+              Celebrate
+            </button>
+            <a class="ghost-button" href="#memories">Our Memories</a>
+          </div>
+        </div>
+
+        <div class="cake-stage" aria-label="Animated birthday cake">
+          <div class="cake">
+            <div class="candle">
+              <span class="flame"></span>
+            </div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="plate"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="countdown-band" aria-label="Countdown">
+        <div>
+          <p class="section-kicker">Countdown to her day</p>
+          <h2 id="countdownTitle">Almost time for the surprise</h2>
+        </div>
+        <div class="countdown" id="countdown">
+          <span><strong id="days">0</strong>Days</span>
+          <span><strong id="hours">0</strong>Hours</span>
+          <span><strong id="minutes">0</strong>Minutes</span>
+          <span><strong id="seconds">0</strong>Seconds</span>
+        </div>
+      </section>
+
+      <section class="memory-section" id="memories" aria-label="Photo memories">
+        <div class="section-heading">
+          <p class="section-kicker">Memory collage</p>
+          <h2>Our beautiful little moments</h2>
+        </div>
+
+       <div class="collage-grid">
+
+  <article class="memory-card collage-large">
+    <img src="assets/photos/photo-1.jpg" alt="Favorite memory one" />
+    <div>
+      <h3>Her Smile</h3>
+      <p>The kind of smile that makes an ordinary day feel special.</p>
+    </div>
+  </article>
+
+  <article class="memory-card">
+    <img src="assets/photos/photo-2.jpg" alt="Favorite memory two" />
+    <div>
+      <h3>Our Story</h3>
+      <p>Every small moment with you becomes something I remember.</p>
+    </div>
+  </article>
+
+  <article class="memory-card">
+    <img src="assets/photos/photo-3.jpg" alt="Favorite memory three" />
+    <div>
+      <h3>Forever Favorite</h3>
+      <p>You are my favorite person and my happiest surprise.</p>
+    </div>
+  </article>
+
+  <article class="memory-card collage-tall">
+    <img src="assets/photos/photo-4.jpg" alt="Favorite memory four" />
+    <div>
+      <h3>Sweet Days</h3>
+      <p>Simple days become magical when they are with you.</p>
+    </div>
+  </article>
+
+  <article class="memory-card">
+    <img src="assets/photos/photo-5.jpg" alt="Favorite memory five" />
+    <div>
+      <h3>My Favorite</h3>
+      <p>A photo, a feeling, and a memory I never want to lose.</p>
+    </div>
+  </article>
+
+  <article class="memory-card collage-wide">
+    <img src="assets/photos/photo-6.jpg" alt="Favorite memory six" />
+    <div>
+      <h3>More To Come</h3>
+      <p>This is only the beginning of many more memories together.</p>
+    </div>
+  </article>
+
+  <!-- New Photo 7 -->
+  <article class="memory-card">
+    <img src="assets/photos/photo-7.jpg" alt="Favorite memory seven" />
+    <div>
+      <h3>Golden Moments</h3>
+      <p>Every picture tells a story that stays close to my heart.</p>
+    </div>
+  </article>
+
+  <!-- New Photo 8 -->
+  <article class="memory-card collage-wide">
+    <img src="assets/photos/photo-8.jpg" alt="Favorite memory eight" />
+    <div>
+      <h3>Endless Memories</h3>
+      <p>Some memories are too beautiful to ever fade away.</p>
+    </div>
+  </article>
+
+</div>
+      <section class="letter-section" aria-label="Birthday note">
+        <p class="section-kicker">A note for you</p>
+        <h2>To the girl who makes my heart happy</h2>
+        <p>
+          On your birthday, I just want you to know how special you are to me.
+          May this year bring you more love, more laughter, and everything your
+          heart is wishing for. I am lucky to have you in my life.
+        </p>
+        <button class="primary-button sparkle-button" type="button">
+          Send Love
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
